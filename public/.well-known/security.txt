@@ -1,4 +1,4 @@
 Contact: mailto:cartecianolance@gmail.com
 Expires: 2027-06-25T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://384721.xyz/.well-known/security.txt
+Canonical: https://lancecarteciano.com/.well-known/security.txt

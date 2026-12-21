@@ -4,7 +4,7 @@
 - Client: Personal project
 - Role: Frontend developer
 - Stack: TypeScript, Vite, CodeMirror 6, Marked, DOMPurify, Vitest, Playwright
-- Homepage image: https://384721.xyz/images/projects/another-markdown-viewer-featured.png
+- Homepage image: https://lancecarteciano.com/images/projects/another-markdown-viewer-featured.png
 
 ## Summary
 
@@ -43,7 +43,7 @@ I kept the editor, renderer, recovery, and file actions separate so each part ha
 
 The v0.1.0 app supports source editing, a sanitized GFM preview, local draft recovery, Markdown file operations, and browser print-to-PDF.
 
-- Deployed the v0.1.0 project as a live site at https://md-viewer.384721.xyz/ and kept the source available in a public GitHub repository.
+- Deployed the v0.1.0 project as a live site at https://md-viewer.lancecarteciano.com/ and kept the source available in a public GitHub repository.
 - The browser workflow keeps editing, rendering, recovery, and print preparation on the client without a required backend runtime.
 - The project keeps Markdown as editable text instead of treating the rendered document as the source.
 

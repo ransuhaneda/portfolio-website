@@ -4,7 +4,7 @@
 
 Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows.
 
-[Download resume (PDF)](https://384721.xyz/files/carteciano_lance-resume.pdf)
+[Download resume (PDF)](https://lancecarteciano.com/files/carteciano_lance-resume.pdf)
 
 ## Skills
 

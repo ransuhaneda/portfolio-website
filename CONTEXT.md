@@ -5,15 +5,15 @@ This context defines the people, outcomes, and evidence that guide decisions abo
 ## Language
 
 **Primary audience**:
-A hiring manager or engineering lead evaluating Lance for frontend developer employment.
+A hiring manager or engineering lead evaluating Lance for Full Stack Web Developer employment.
 _Avoid_: Technical audience, recruiter audience, everyone
 
 **Target role**:
-A frontend developer role, supported by Lance’s WordPress implementation background and visual-design experience.
-_Avoid_: Graphic designer role, WordPress-only role, full-stack role
+A Full Stack Web Developer role, supported by Lance’s WordPress implementation background and visual-design experience.
+_Avoid_: Graphic designer role, WordPress-only role, frontend-only role
 
 **Primary outcome**:
-A qualified job interview for a frontend developer role.
+A qualified job interview for a Full Stack Web Developer role.
 _Avoid_: Conversion, lead, engagement
 
 **Visitor journey**:

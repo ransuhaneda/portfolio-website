@@ -4,7 +4,7 @@
 - Client: Personal project
 - Role: Individual course project
 - Stack: Laravel 12, PHP, Blade, Bootstrap, Tailwind CSS, Alpine.js, Spatie Media Library
-- Homepage image: https://384721.xyz/images/home/featured-project-3.png
+- Homepage image: https://lancecarteciano.com/images/home/featured-project-3.png
 
 ## Summary
 

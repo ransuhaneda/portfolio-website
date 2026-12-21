@@ -66,14 +66,17 @@ describe("blog content contract", () => {
     expect(parseBlogMarkdownBlocks("```\n  x\n\n y\n```")).toEqual([
       { type: "code", language: undefined, code: "  x\n\n y" },
     ]);
-    const html = renderBlogHtml(parseBlogPost(article()).body, "https://384721.xyz/blog/fixture");
+    const html = renderBlogHtml(
+      parseBlogPost(article()).body,
+      "https://lancecarteciano.com/blog/fixture",
+    );
     expect(html).toContain("<strong>bold</strong>");
-    expect(html).toContain('href="https://384721.xyz/about"');
+    expect(html).toContain('href="https://lancecarteciano.com/about"');
     expect(html).toContain("  &lt;script&gt;unsafe &amp; text&lt;/script&gt;");
     expect(
       renderBlogHtml(
         "<img src=x onerror=alert(1)> [bad](javascript:alert) `code`",
-        "https://384721.xyz",
+        "https://lancecarteciano.com",
       ),
     ).not.toContain("<img");
     for (const url of [
@@ -82,7 +85,7 @@ describe("blog content contract", () => {
       "java\nscript:evil",
       "vbscript:evil",
     ])
-      expect(safeBlogUrl(url, "https://384721.xyz")).toBeUndefined();
+      expect(safeBlogUrl(url, "https://lancecarteciano.com")).toBeUndefined();
   });
 
   it("generates published-only outputs and removes only owned renamed/deleted mirrors", async () => {

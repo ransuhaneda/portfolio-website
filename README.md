@@ -4,7 +4,7 @@ A case-study portfolio for Lance Carteciano, built with React, TypeScript, SCSS,
 
 ## Public launch status
 
-Intended production: https://384721.xyz on Cloudflare Pages. GitHub Pages is a noindex preview under `/portfolio-website/`. Launch approval and deployment are separate operator steps. The default build is public-only; admin source is retained but not shipped, and Cloudflare admin routes fail closed.
+Intended production: https://lancecarteciano.com on Cloudflare Pages. GitHub Pages is a noindex preview under `/portfolio-website/`. Launch approval and deployment are separate operator steps. The default build is public-only; admin source is retained but not shipped, and Cloudflare admin routes fail closed.
 
 ## Features
 
