@@ -7,7 +7,7 @@ export function routeMetaDescriptors(pathname: string): MetaDescriptor[] {
   const image = meta.image
     ? meta.image.startsWith("http")
       ? meta.image
-      : `https://384721.xyz${meta.image}`
+      : `${content.site.siteUrl}${meta.image}`
     : undefined;
   const descriptors: MetaDescriptor[] = [
     { title: meta.title },

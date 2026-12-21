@@ -106,12 +106,12 @@ describe("public launch boundaries", () => {
 
   it("keeps route metadata truthful and preview unindexed", () => {
     expect(getRouteMetadata("/").title).toBe(
-      "Frontend Web Developer in the Philippines | Lance Carteciano",
+      "Full Stack Web Developer in the Philippines | Lance Carteciano",
     );
     expect(getRouteMetadata("/").title).not.toContain(siteContent.home.hero.title);
     expect(routeMetadata).toHaveLength(20);
 
-    expect(getRouteMetadata("/resume/").canonical).toBe("https://384721.xyz/resume");
+    expect(getRouteMetadata("/resume/").canonical).toBe("https://lancecarteciano.com/resume");
     expect(getRouteMetadata("/blog/missing").found).toBe(false);
     expect(getRouteMetadata("/blog/missing").canonical).toBeUndefined();
     expect(metadataTags("/resume", true)).toContain("noindex, nofollow");

@@ -13,10 +13,11 @@ const root = path.resolve(import.meta.dirname, "..");
 const publicDir = path.join(root, "public");
 const skillDir = path.join(publicDir, ".well-known", "agent-skills", "site-navigation");
 const blogDir = path.join(root, "content", "blog");
-const siteUrl = (process.env.SITE_URL || siteContent.site.siteUrl || "https://384721.xyz").replace(
-  /\/$/,
-  "",
-);
+const siteUrl = (
+  process.env.SITE_URL ||
+  siteContent.site.siteUrl ||
+  "https://lancecarteciano.com"
+).replace(/\/$/, "");
 const email = process.env.CONTACT_EMAIL || siteContent.site.email;
 
 const featuredProjects = siteContent.home.featuredProjects.slugs
