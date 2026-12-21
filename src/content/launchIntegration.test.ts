@@ -106,7 +106,7 @@ describe("public launch boundaries", () => {
 
   it("keeps route metadata truthful and preview unindexed", () => {
     expect(getRouteMetadata("/").title).toBe(
-      "Frontend Web Developer in the Philippines | Lance Carteciano",
+      "Full Stack Web Developer in the Philippines | Lance Carteciano",
     );
     expect(getRouteMetadata("/").title).not.toContain(siteContent.home.hero.title);
     expect(routeMetadata).toHaveLength(20);
