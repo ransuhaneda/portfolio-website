@@ -2,7 +2,7 @@
 
 Case-study style project archive.
 
-## [Another Markdown Viewer](https://384721.xyz/projects/another-markdown-viewer.md)
+## [Another Markdown Viewer](https://lancecarteciano.com/projects/another-markdown-viewer.md)
 
 - Year: 2026
 - Client: Personal project
@@ -11,7 +11,7 @@ Case-study style project archive.
 
 A client-side Markdown workspace for editing source, checking a rendered preview, recovering a local draft, and exporting a print-ready PDF.
 
-## [Debase browser-local Base64 tools](https://384721.xyz/projects/debase.md)
+## [Debase browser-local Base64 tools](https://lancecarteciano.com/projects/debase.md)
 
 - Year: 2026
 - Client: Personal project
@@ -20,7 +20,7 @@ A client-side Markdown workspace for editing source, checking a rendered preview
 
 A browser tool for encoding and decoding text and files as Base64, Base64URL, or Data URLs. The data stays on the device.
 
-## [ABCDE Creative Studio website](https://384721.xyz/projects/abcde-creative.md)
+## [ABCDE Creative Studio website](https://lancecarteciano.com/projects/abcde-creative.md)
 
 - Year: 2025
 - Client: ABCDE Creative Studio
@@ -29,7 +29,7 @@ A browser tool for encoding and decoding text and files as Base64, Base64URL, or
 
 Frontend work for the ABCDE Creative Studio website and related client projects. I translated Figma designs into responsive React pages and shared sections.
 
-## [Nsight Index blog management system](https://384721.xyz/projects/nsight-index.md)
+## [Nsight Index blog management system](https://lancecarteciano.com/projects/nsight-index.md)
 
 - Year: 2026
 - Client: Personal project
@@ -38,7 +38,7 @@ Frontend work for the ABCDE Creative Studio website and related client projects.
 
 A Laravel 12 blog platform with authentication, content publishing, profiles, categories, comments, likes, follows, media uploads, and timezone-aware scheduling.
 
-## [Git-backed portfolio content system](https://384721.xyz/projects/portfolio-cms.md)
+## [Git-backed portfolio content system](https://lancecarteciano.com/projects/portfolio-cms.md)
 
 - Year: 2026
 - Client: Personal portfolio
@@ -47,7 +47,7 @@ A Laravel 12 blog platform with authentication, content publishing, profiles, ca
 
 The content system behind this site: one JSON file feeds the React pages, generated Markdown, project pages, and machine-readable indexes.
 
-## [Yay Nay feature voting platform](https://384721.xyz/projects/yay-nay-feature-vote.md)
+## [Yay Nay feature voting platform](https://lancecarteciano.com/projects/yay-nay-feature-vote.md)
 
 - Year: 2026
 - Client: Personal project
@@ -56,7 +56,7 @@ The content system behind this site: one JSON file feeds the React pages, genera
 
 A feature-voting platform built with Laravel, Inertia, React, and server-side rendering. Users can propose features, discuss them, and vote on what should be prioritized.
 
-## [React GSAP animation study](https://384721.xyz/projects/gsap-animation.md)
+## [React GSAP animation study](https://lancecarteciano.com/projects/gsap-animation.md)
 
 - Year: 2026
 - Client: Personal project
@@ -65,7 +65,7 @@ A feature-voting platform built with Laravel, Inertia, React, and server-side re
 
 A React and GSAP practice build based on a public tutorial, documented as an animation study with clear attribution.
 
-## [Tetherly bio link app](https://384721.xyz/projects/tetherly.md)
+## [Tetherly bio link app](https://lancecarteciano.com/projects/tetherly.md)
 
 - Year: 2026
 - Client: Personal project

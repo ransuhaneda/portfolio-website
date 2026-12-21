@@ -14,20 +14,20 @@ HI, I’M LANCE. A FULL-STACK WEB DEVELOPER BASED IN THE PHILIPPINES.
 
 ## Main pages
 
-- [Home](https://384721.xyz/index.md): Code, design, and the web.
-- [About](https://384721.xyz/about.md): Code, design, and the web.
-- [Blog](https://384721.xyz/blog.md): Things I learn while building and maintaining websites.
-- [Projects](https://384721.xyz/projects.md): Project index and case-study summaries.
-- [Contact](https://384721.xyz/contact.md): Code, design, and the web.
-- [Resume](https://384721.xyz/resume.md): Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows.
-- [Design system](https://384721.xyz/design-system.md): A public reference for the colors, type, spacing, grid, components, and motion rules used on this site.
+- [Home](https://lancecarteciano.com/index.md): Code, design, and the web.
+- [About](https://lancecarteciano.com/about.md): Code, design, and the web.
+- [Blog](https://lancecarteciano.com/blog.md): Things I learn while building and maintaining websites.
+- [Projects](https://lancecarteciano.com/projects.md): Project index and case-study summaries.
+- [Contact](https://lancecarteciano.com/contact.md): Code, design, and the web.
+- [Resume](https://lancecarteciano.com/resume.md): Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows.
+- [Design system](https://lancecarteciano.com/design-system.md): A public reference for the colors, type, spacing, grid, components, and motion rules used on this site.
 
 ## Featured case studies
 
-- [ABCDE Creative Studio website](https://384721.xyz/projects/abcde-creative.md): Frontend work for the ABCDE Creative Studio website and related client projects. I translated Figma designs into responsive React pages and shared sections.
-- [Another Markdown Viewer](https://384721.xyz/projects/another-markdown-viewer.md): A client-side Markdown workspace for editing source, checking a rendered preview, recovering a local draft, and exporting a print-ready PDF.
-- [Debase browser-local Base64 tools](https://384721.xyz/projects/debase.md): A browser tool for encoding and decoding text and files as Base64, Base64URL, or Data URLs. The data stays on the device.
-- [Git-backed portfolio content system](https://384721.xyz/projects/portfolio-cms.md): The content system behind this site: one JSON file feeds the React pages, generated Markdown, project pages, and machine-readable indexes.
+- [ABCDE Creative Studio website](https://lancecarteciano.com/projects/abcde-creative.md): Frontend work for the ABCDE Creative Studio website and related client projects. I translated Figma designs into responsive React pages and shared sections.
+- [Another Markdown Viewer](https://lancecarteciano.com/projects/another-markdown-viewer.md): A client-side Markdown workspace for editing source, checking a rendered preview, recovering a local draft, and exporting a print-ready PDF.
+- [Debase browser-local Base64 tools](https://lancecarteciano.com/projects/debase.md): A browser tool for encoding and decoding text and files as Base64, Base64URL, or Data URLs. The data stays on the device.
+- [Git-backed portfolio content system](https://lancecarteciano.com/projects/portfolio-cms.md): The content system behind this site: one JSON file feeds the React pages, generated Markdown, project pages, and machine-readable indexes.
 
 ## Highlighted skills
 
@@ -81,31 +81,31 @@ I enjoy work where I can use both design and development. I can take a visual di
 
 Things I learn while building and maintaining websites.
 
-## [Keeping Markdown source in charge](https://384721.xyz/blog/keeping-markdown-source-in-charge.md)
+## [Keeping Markdown source in charge](https://lancecarteciano.com/blog/keeping-markdown-source-in-charge.md)
 
 - Date: 2026-09-27
 
 How I keep the Markdown document canonical while the editor, rendered preview, local recovery, and PDF export each do a separate job.
 
-## [A passing build is not a finished interface](https://384721.xyz/blog/build-correctness-is-not-visual-correctness.md)
+## [A passing build is not a finished interface](https://lancecarteciano.com/blog/build-correctness-is-not-visual-correctness.md)
 
 - Date: 2026-08-26
 
 Why frontend work needs a rendered check after the code passes: layout, hierarchy, wrapping, and containment only exist in the browser.
 
-## [A Git release workflow for small teams](https://384721.xyz/blog/git-release-workflow-for-small-teams.md)
+## [A Git release workflow for small teams](https://lancecarteciano.com/blog/git-release-workflow-for-small-teams.md)
 
 - Date: 2026-08-21
 
 A branch, merge, tag, and cleanup workflow for teams that want reviewable Git history without extra ceremony.
 
-## [Why this portfolio uses a Git-backed content system](https://384721.xyz/blog/git-backed-portfolio-cms.md)
+## [Why this portfolio uses a Git-backed content system](https://lancecarteciano.com/blog/git-backed-portfolio-cms.md)
 
 - Date: 2026-07-22
 
 How JSON and Markdown keep the portfolio's visible pages, mirrors, and project notes in sync.
 
-## [Writing portfolio case studies people can trust](https://384721.xyz/blog/writing-useful-portfolio-case-studies.md)
+## [Writing portfolio case studies people can trust](https://lancecarteciano.com/blog/writing-useful-portfolio-case-studies.md)
 
 - Date: 2026-07-22
 
@@ -425,7 +425,7 @@ Use the smallest accurate claim, put the proof near it, and describe what change
 
 Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows.
 
-[Download resume (PDF)](https://384721.xyz/files/carteciano_lance-resume.pdf)
+[Download resume (PDF)](https://lancecarteciano.com/files/carteciano_lance-resume.pdf)
 
 ## Skills
 
@@ -509,7 +509,7 @@ Frontend and WordPress developer with production experience building custom them
 - Client: Personal project
 - Role: Frontend developer
 - Stack: TypeScript, Vite, CodeMirror 6, Marked, DOMPurify, Vitest, Playwright
-- Homepage image: https://384721.xyz/images/projects/another-markdown-viewer-featured.png
+- Homepage image: https://lancecarteciano.com/images/projects/another-markdown-viewer-featured.png
 
 ## Summary
 
@@ -548,7 +548,7 @@ I kept the editor, renderer, recovery, and file actions separate so each part ha
 
 The v0.1.0 app supports source editing, a sanitized GFM preview, local draft recovery, Markdown file operations, and browser print-to-PDF.
 
-- Deployed the v0.1.0 project as a live site at https://md-viewer.384721.xyz/ and kept the source available in a public GitHub repository.
+- Deployed the v0.1.0 project as a live site at https://md-viewer.lancecarteciano.com/ and kept the source available in a public GitHub repository.
 - The browser workflow keeps editing, rendering, recovery, and print preparation on the client without a required backend runtime.
 - The project keeps Markdown as editable text instead of treating the rendered document as the source.
 
@@ -571,7 +571,7 @@ Keeping the raw Markdown as the source of truth made it easier to connect editin
 - Client: Personal project
 - Role: Frontend developer
 - Stack: React, TypeScript, Vite, SCSS, Vitest, Playwright
-- Homepage image: https://384721.xyz/images/projects/debase-featured.png
+- Homepage image: https://lancecarteciano.com/images/projects/debase-featured.png
 
 ## Summary
 
@@ -631,7 +631,7 @@ I trust small utilities more when the interface and codebase state their privacy
 - Client: ABCDE Creative Studio
 - Role: Web Developer
 - Stack: React, TypeScript, JavaScript, HTML5, CSS3, Figma, GitHub Actions, Cloudflare
-- Homepage image: https://384721.xyz/images/projects/abcde-creative-featured.png
+- Homepage image: https://lancecarteciano.com/images/projects/abcde-creative-featured.png
 
 ## Summary
 
@@ -691,7 +691,7 @@ I check the real page at the widths people will use instead of stopping after th
 - Client: Personal project
 - Role: Individual course project
 - Stack: Laravel 12, PHP, Blade, Bootstrap, Tailwind CSS, Alpine.js, Spatie Media Library
-- Homepage image: https://384721.xyz/images/home/featured-project-3.png
+- Homepage image: https://lancecarteciano.com/images/home/featured-project-3.png
 
 ## Summary
 
@@ -749,7 +749,7 @@ The useful part of this project is the working publishing flow, so that is what 
 - Client: Personal portfolio
 - Role: Frontend developer
 - Stack: React, TypeScript, JSON content, Markdown, Cloudflare Pages, Vite
-- Homepage image: https://384721.xyz/images/projects/portfolio-featured.png
+- Homepage image: https://lancecarteciano.com/images/projects/portfolio-featured.png
 
 ## Summary
 

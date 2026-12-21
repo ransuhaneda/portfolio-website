@@ -111,7 +111,7 @@ describe("public launch boundaries", () => {
     expect(getRouteMetadata("/").title).not.toContain(siteContent.home.hero.title);
     expect(routeMetadata).toHaveLength(20);
 
-    expect(getRouteMetadata("/resume/").canonical).toBe("https://384721.xyz/resume");
+    expect(getRouteMetadata("/resume/").canonical).toBe("https://lancecarteciano.com/resume");
     expect(getRouteMetadata("/blog/missing").found).toBe(false);
     expect(getRouteMetadata("/blog/missing").canonical).toBeUndefined();
     expect(metadataTags("/resume", true)).toContain("noindex, nofollow");
