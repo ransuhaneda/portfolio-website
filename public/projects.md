@@ -7,7 +7,7 @@ Case-study style project archive.
 - Year: 2026
 - Client: Personal project
 - Role: Frontend developer
-- Stack: TypeScript, Vite, CodeMirror 6, Marked, DOMPurify, Vitest, Playwright
+- Stack: TypeScript, Vite, CodeMirror 6, Marked, DOMPurify, Vitest
 
 A client-side Markdown workspace for editing source, checking a rendered preview, recovering a local draft, and exporting a print-ready PDF.
 
