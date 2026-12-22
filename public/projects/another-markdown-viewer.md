@@ -3,7 +3,7 @@
 - Year: 2026
 - Client: Personal project
 - Role: Frontend developer
-- Stack: TypeScript, Vite, CodeMirror 6, Marked, DOMPurify, Vitest, Playwright
+- Stack: TypeScript, Vite, CodeMirror 6, Marked, DOMPurify, Vitest
 - Homepage image: https://lancecarteciano.com/images/projects/another-markdown-viewer-featured.png
 
 ## Summary
@@ -37,7 +37,7 @@ I kept the editor, renderer, recovery, and file actions separate so each part ha
 - Kept raw Markdown as the canonical document state and sanitized rendered HTML with DOMPurify and an explicit URL policy.
 - Added source ranges to rendered blocks so selecting preview content can take me back to its Markdown source.
 - Separated automatic local draft recovery from explicit Markdown file downloads, and used browser print styles for PDF export.
-- Added Vitest and Playwright coverage for Markdown behavior and browser workflows.
+- Added Vitest coverage for Markdown behavior.
 
 ## Result
 

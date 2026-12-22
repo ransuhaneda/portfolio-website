@@ -364,15 +364,7 @@
       "summary": "A client-side Markdown workspace for editing source, checking a rendered preview, recovering a local draft, and exporting a print-ready PDF.",
       "role": "Frontend developer",
       "responsibility": "I built this project independently from the initial product idea through implementation, testing, and deployment. I owned the editor, Markdown rendering, browser storage, file operations, PDF export, and release verification.",
-      "stack": [
-        "TypeScript",
-        "Vite",
-        "CodeMirror 6",
-        "Marked",
-        "DOMPurify",
-        "Vitest",
-        "Playwright"
-      ],
+      "stack": ["TypeScript", "Vite", "CodeMirror 6", "Marked", "DOMPurify", "Vitest"],
       "links": [
         {
           "label": "Visit website",
@@ -389,7 +381,7 @@
         "Kept raw Markdown as the canonical document state and sanitized rendered HTML with DOMPurify and an explicit URL policy.",
         "Added source ranges to rendered blocks so selecting preview content can take me back to its Markdown source.",
         "Separated automatic local draft recovery from explicit Markdown file downloads, and used browser print styles for PDF export.",
-        "Added Vitest and Playwright coverage for Markdown behavior and browser workflows."
+        "Added Vitest coverage for Markdown behavior."
       ],
       "outcome": [
         "Deployed the v0.1.0 project as a live site at https://md-viewer.lancecarteciano.com/ and kept the source available in a public GitHub repository.",
