@@ -85,7 +85,7 @@
     "principlesSectionTitle": "What matters to me",
     "toolsSectionTitle": "Tools I use",
     "body": [
-      "I work as a Full Stack Web Developer and graphic designer at Tech Support Plus I.T Service in Taguig City, Manila. My work includes custom WordPress themes, Elementor migrations, reusable modules, responsive MVP landing-page demos, content updates, security recovery, and deployment support.",
+      "I work as a Frontend Web Developer and Graphic Designer at Tech Support Plus I.T Service in Taguig City, Manila. My work includes custom WordPress themes, Elementor migrations, reusable modules, responsive MVP landing-page demos, content updates, security recovery, and deployment support.",
       "At ABCDE Creative Studio, I turned Figma designs into responsive React pages and reusable sections. My earlier work in print and social media design taught me to pay attention to the small details and the final output.",
       "I enjoy work where I can use both design and development. I can take a visual direction, build the page, and make it easy for someone else to update later."
     ],
@@ -151,10 +151,10 @@
   "resume": {
     "download": { "href": "/files/carteciano_lance-resume.pdf", "label": "Download resume (PDF)" },
     "eyebrow": "Resume",
-    "headline": "Frontend & WordPress Developer",
+    "headline": "Full-Stack Web Developer",
     "summary": "Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows.",
     "summaryParagraphs": [
-      "Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. ",
+      "Full-Stack Web developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. ",
       "Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows."
     ],
     "highlightsSectionTitle": "At a glance",
