@@ -63,7 +63,7 @@ HI, I’M LANCE. A FULL-STACK WEB DEVELOPER BASED IN THE PHILIPPINES.
 ## About
 # About
 
-I work as a Full Stack Web Developer and graphic designer at Tech Support Plus I.T Service in Taguig City, Manila. My work includes custom WordPress themes, Elementor migrations, reusable modules, responsive MVP landing-page demos, content updates, security recovery, and deployment support.
+I work as a Frontend Web Developer and Graphic Designer at Tech Support Plus I.T Service in Taguig City, Manila. My work includes custom WordPress themes, Elementor migrations, reusable modules, responsive MVP landing-page demos, content updates, security recovery, and deployment support.
 
 At ABCDE Creative Studio, I turned Figma designs into responsive React pages and reusable sections. My earlier work in print and social media design taught me to pay attention to the small details and the final output.
 
@@ -421,7 +421,7 @@ Use the smallest accurate claim, put the proof near it, and describe what change
 ## Resume
 # Resume
 
-## Frontend & WordPress Developer
+## Full-Stack Web Developer
 
 Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows.
 
