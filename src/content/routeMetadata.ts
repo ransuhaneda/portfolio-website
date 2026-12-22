@@ -2,9 +2,7 @@ import content from "../../content/site-content.json" with { type: "json" };
 import seo from "../../content/seo.json" with { type: "json" };
 import posts from "./publishedBlogPosts.json" with { type: "json" };
 
-const homeImage = content.projects.find(
-  (project) => project.slug === content.home.featuredProjects.slugs[0],
-)?.image?.src;
+const defaultImage = "/images/og-default.png";
 
 const personSchema = {
   "@context": "https://schema.org",
@@ -32,7 +30,6 @@ export const routeMetadata = [
     path: "/",
     title: seo.pages.home.title,
     description: seo.pages.home.description,
-    image: homeImage,
   },
   { path: "/about", ...seo.pages.about },
   { path: "/resume", ...seo.pages.resume },
@@ -64,7 +61,7 @@ export function getRouteMetadata(pathname: string) {
     description: entry?.description ?? seo.pages.notFound.description,
     canonical: entry ? `${content.site.siteUrl}${entry.path}` : undefined,
     date: entry && "date" in entry ? String(entry.date) : undefined,
-    image: entry?.image,
+    image: (entry && "image" in entry ? entry.image : undefined) ?? defaultImage,
     found: Boolean(entry),
   };
 }
