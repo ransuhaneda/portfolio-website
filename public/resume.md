@@ -1,6 +1,6 @@
 # Resume
 
-## Frontend & WordPress Developer
+## Full-Stack Web Developer
 
 Frontend and WordPress developer with production experience building custom themes, Elementor systems, reusable page structures, and responsive React interfaces. Maintains company and client websites across development, security, QA, deployment, and recovery, with a visual-design background that supports accurate design implementation and practical content workflows.
 
